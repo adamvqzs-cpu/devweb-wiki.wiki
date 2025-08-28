@@ -1,0 +1,1 @@
+PHP ook genoemt als Hypertext Preprocessor. Het is vooral bedoelt voor het back-end van een website, ook geweten als het gedeelte van een website die je nooit zal zien als een normale gebruiker. 
